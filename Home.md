@@ -36,5 +36,6 @@ The relatively recent addition of PWM control for spindle speed, has opened a ne
 * PWM command must be connected to Arduino Pin 11 (see : https://github.com/grbl/grbl/wiki/Connecting-Grbl figures)
 * MANDATORY : A pull down must be installed on Pin11 to avoid laser On during Reset!!!!!!
 
-
 For GRBL detailled instruction see GRBL's wiki or in french see my guide http://www.civade.com/post/2014/01/02/Arduino-et-GRBL-l-incontournable-solution-pour-piloter-une-petite-CNC 
+
+**Warning.. Follow security instructions about lasers... googles, protectons, etc... User a closed cabinet and design the machine with security considerations... (safety switches when opening cover, etc..). **
