@@ -4,7 +4,7 @@ It will be destroyed as soon as a grbl driver will be integrated in LiLaserCut m
 
 ## GRBL
 Grbl (https://github.com/grbl/grbl) is  an open source, embedded, high performance g-code-parser and CNC milling controller written in optimized C that will run on a straight Arduino ( https://github.com/grbl/grbl/wiki )
-The relatively recent addition of PWM control for spindle speed, has opened a new filed of expermitentation : DIY Laser cutters.
+The relatively recent addition of PWM control for spindle speed, has opened a new field of experimentation : DIY Laser cutters.
 
 ## Machine configuration for tests
 * At least 2 motors should be configured on X/Y
