@@ -23,10 +23,14 @@ The relatively recent addition of PWM control for spindle speed, has opened a ne
 
 `//#define HOMING_CYCLE_1   // OPTIONAL: `
 
-* Orginin must be 0,0 afeter homing (in config.h) 
+* Orginin must be 0,0 after homing (in config.h) 
+
 `#define HOMING_FORCE_SET_ORIGIN`
+
 * PWM control must be activated 
+
 `#define VARIABLE_SPINDLE`
+
 * Choosen laser must be PWM controllable. 0V for no laser...
 * PWM command must be connected to Arduino Pin 11 (see : https://github.com/grbl/grbl/wiki/Connecting-Grbl figures)
 * MANDATORY : A pull down must be installed on Pin11 to avoid laser On during Reset!!!!!!
