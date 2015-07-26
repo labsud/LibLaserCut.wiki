@@ -13,13 +13,13 @@ The relatively recent addition of PWM control for spindle speed, has opened a ne
 
 **Homing for 3 stiches (X, Y, Z)**
 
-`#define HOMING_CYCLE_0 (1<<Z_AXIS)                // REQUIRED: First move Z to clear workspace.`
-`#define HOMING_CYCLE_1 ((1<<X_AXIS)|(1<<Y_AXIS))  // OPTIONAL: Then move X,Y at the same time.`
+`#define HOMING_CYCLE_0 (1<<Z_AXIS)                // REQUIRED: First move Z to clear workspace.
+#define HOMING_CYCLE_1 ((1<<X_AXIS)|(1<<Y_AXIS))  // OPTIONAL: Then move X,Y at the same time.`
 
 **Homing for only 2 switches X & Y**
 
-`#define HOMING_CYCLE_0 (((1<<X_AXIS)|(1<<Y_AXIS)) )   // REQUIRED: Then move X,Y at the same time.`
-`//#define HOMING_CYCLE_1   // OPTIONAL: `
+`#define HOMING_CYCLE_0 (((1<<X_AXIS)|(1<<Y_AXIS)) )   // REQUIRED: Then move X,Y at the same time.
+//#define HOMING_CYCLE_1   // OPTIONAL: `
 
 * Orginin must be 0,0 afeter homing (in config.h) 
 `#define HOMING_FORCE_SET_ORIGIN`
